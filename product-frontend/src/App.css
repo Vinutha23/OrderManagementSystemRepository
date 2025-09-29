@@ -1,0 +1,186 @@
+body {
+  background: #3b6ce6; 
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  text-align: center;
+  color: #2d2d2d;
+  font-size: 2.3rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.product-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.product-form input {
+  padding: 0.6rem;
+  border: 1px solid #c23636;
+  border-radius: 8px;
+  flex: 1 1 150px;
+  font-size: 0.95rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.product-form input:focus {
+  outline: none;
+  border-color: #ff6f61;
+  box-shadow: 0 0 6px rgba(255, 111, 97, 0.5);
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #fff;
+  transition: background 0.3s, transform 0.1s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #ff6f61;     
+}
+.btn-primary:hover {
+  background-color: #e85d50;
+}
+
+.btn-secondary {
+  background-color: #ffa500;      
+}
+.btn-secondary:hover {
+  background-color: #e59400;
+}
+
+.btn-danger {
+  background-color: #ff3b30;     
+}
+.btn-danger:hover {
+  background-color: #e02b22;
+}
+
+.btn-success {
+  background-color: #28c76f;     
+}
+.btn-success:hover {
+  background-color: #22b15f;
+}
+
+.btn-small {
+  padding: 0.3rem 0.6rem;
+  margin: 0 0.25rem;
+  font-size: 0.85rem;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.product-table th,
+.product-table td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+.product-table th {
+  background-color: #3b6ce6; 
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+.product-table tr:hover {
+  background-color: #e0ecff; 
+  transition: background 0.3s;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1.8rem;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.page-btn,
+.page-number {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #3b6ce6;
+  background-color: #ffffff;
+  color: #3b6ce6;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.page-btn:disabled,
+.page-number:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  border-color: #ccc;
+  color: #999;
+}
+
+.page-btn:hover:not(:disabled),
+.page-number:hover:not(.active) {
+  background-color: #e0ecff;
+  color: #2b54c2;
+}
+
+.page-number.active {
+  background-color: #ff6f61;  
+  color: #fff;
+  border-color: #ff6f61;
+  transform: scale(1.05);
+}
+.login-container {
+  max-width: 400px;
+  margin: 6rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form input {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #3b6ce6;
+  box-shadow: 0 0 6px rgba(59, 108, 230, 0.5);
+}
+
+
